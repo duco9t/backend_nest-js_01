@@ -4,9 +4,6 @@ import { databaseConfig } from './config/database.config';
 import { UserModule } from './modules/user/user.module';
 
 @Module({
-  imports: [
-    TypeOrmModule.forRoot(databaseConfig),
-    UserModule
-  ],
+  imports: [TypeOrmModule.forRoot(databaseConfig), UserModule],
 })
 export class AppModule {}
